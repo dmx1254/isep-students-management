@@ -1,0 +1,70 @@
+================================================================
+    ISEP SGE Backend - DÉMARRAGE RAPIDE
+================================================================
+
+📁 Vous êtes dans : backend/
+
+⚡ INSTALLATION EN 7 ÉTAPES :
+
+1️⃣  Créer l'environnement virtuel :
+    python -m venv venv
+
+2️⃣  Activer l'environnement :
+    Windows PowerShell: .\venv\Scripts\Activate.ps1
+    Windows Git Bash: source venv/Scripts/activate
+    Linux/Mac: source venv/bin/activate
+
+3️⃣  Mettre à jour pip :
+    python -m pip install --upgrade pip
+
+4️⃣  Installer setuptools (important !) :
+    pip install setuptools
+
+5️⃣  Installer les dépendances :
+    pip install -r requirements.txt
+
+6️⃣  Créer la base de données :
+    python manage.py makemigrations
+    python manage.py migrate
+
+7️⃣  Créer un admin :
+    python manage.py createsuperuser
+    (Entrez: email, nom, prénom, password)
+
+8️⃣  Lancer le serveur :
+    python manage.py runserver
+
+================================================================
+
+✅ BACKEND PRÊT SUR : http://localhost:8000
+✅ ADMIN DJANGO : http://localhost:8000/admin/
+✅ API : http://localhost:8000/api/
+
+================================================================
+
+🔄 COMMANDE RAPIDE (Git Bash - tout en une ligne) :
+cd ~/Desktop/isep/backend && python -m venv venv && source venv/Scripts/activate && python -m pip install --upgrade pip && pip install setuptools && pip install -r requirements.txt && python manage.py makemigrations && python manage.py migrate
+
+================================================================
+
+🔐 TESTER L'API :
+
+1. Se connecter :
+   POST http://localhost:8000/api/auth/login/
+   Body: {"email": "votre@email.com", "password": "motdepasse"}
+
+2. Utiliser le token :
+   Header: Authorization: Bearer <votre_token>
+
+================================================================
+
+💾 PEUPLER AVEC DES DONNÉES DE TEST :
+python manage.py shell < create_sample_data.py
+
+================================================================
+
+📖 Documentation complète : README.md
+📋 Guide détaillé : INSTALLATION.md
+
+================================================================
+
